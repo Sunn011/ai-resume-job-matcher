@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 988 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(Maya Singh) Tj T*
+(maya.singh9003@example.com | https://github.com/mayasingh | https://linkedin.com/in/mayasing) Tj T*
+(Summary) Tj T*
+(Software Engineer - Backend with 8+ years of experience building reliable solutions using py) Tj T*
+(Skills) Tj T*
+(python, siem, docker, kubernetes, redis, node.js, linux, cybersecurity, pytest, kafka, postg) Tj T*
+(Experience) Tj T*
+(Software Engineer - Backend, DataPulse \(2022 - Present\)) Tj T*
+(- Architected high-throughput REST APIs in FastAPI and PostgreSQL handling 74K+ RPM with 99.) Tj T*
+(- Introduced Redis caching and query indexing that cut p99 database latency by 14%.) Tj T*
+(Engineer / Analyst, CloudScale \(2018 - 2022\)) Tj T*
+(- Designed event-driven microservices with Kafka and Docker, eliminating single points of fa) Tj T*
+(- Maintained 7%+ automated unit and integration test coverage using pytest and GitHub Action) Tj T*
+(Education) Tj T*
+(B.S. in Computer Science, State University) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001280 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1350
+%%EOF

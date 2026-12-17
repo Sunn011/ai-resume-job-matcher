@@ -1,0 +1,2561 @@
+jd_id,category,required_years,required_skills,jd_text
+JD_0001,Data Scientist,2,"numpy, python, scikit-learn, matplotlib, sql, a/b testing, statistics, machine learning, pytorch, pyspark","Job Title: Associate Data Scientist
+Company: Vertex Systems
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Associate Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in numpy, python, scikit-learn, matplotlib, sql, a/b testing, statistics, machine learning.
+- B.S. in Statistics or equivalent practical experience.
+
+Preferred Skills
+- Experience with pytorch, pyspark.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0002,Data Scientist,5,"pandas, scikit-learn, a/b testing, python, tableau, pytorch","Job Title: Associate Data Scientist
+Company: FinStack
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Associate Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in pandas, scikit-learn, a/b testing, python.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with tableau, pytorch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0003,Data Scientist,1,"machine learning, pandas, seaborn, scikit-learn, matplotlib, numpy, sql, python, sentence-transformers, pyspark, nlp, feature engineering","Job Title: Senior Data Scientist
+Company: AstraLabs
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in machine learning, pandas, seaborn, scikit-learn, matplotlib, numpy, sql, python.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with sentence-transformers, pyspark, nlp, feature engineering.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0004,Data Scientist,2,"a/b testing, machine learning, pandas, statistics, seaborn, scikit-learn, numpy, python, matplotlib, aws, pytorch","Job Title: Data Scientist
+Company: NovaTech
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in a/b testing, machine learning, pandas, statistics, seaborn, scikit-learn, numpy, python, matplotlib.
+- B.S. in Statistics or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, pytorch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0005,Data Scientist,4,"seaborn, machine learning, a/b testing, numpy, pandas, sql, pytorch, nlp","Job Title: Applied Data Scientist
+Company: Vertex Systems
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Applied Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in seaborn, machine learning, a/b testing, numpy, pandas, sql.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with pytorch, nlp.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0006,Data Scientist,2,"python, statistics, sql, pandas, scikit-learn, matplotlib, numpy, aws, nlp","Job Title: Senior Data Scientist
+Company: NovaTech
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in python, statistics, sql, pandas, scikit-learn, matplotlib, numpy.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, nlp.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0007,Data Scientist,4,"sql, statistics, seaborn, matplotlib, scikit-learn, python, numpy, machine learning, pandas, tableau, aws","Job Title: Senior Data Scientist
+Company: NovaTech
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in sql, statistics, seaborn, matplotlib, scikit-learn, python, numpy, machine learning, pandas.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with tableau, aws.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0008,Data Scientist,3,"pandas, python, numpy, machine learning, statistics, a/b testing, seaborn, matplotlib, scikit-learn, sql, pyspark, sentence-transformers","Job Title: Applied Data Scientist
+Company: AstraLabs
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Applied Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in pandas, python, numpy, machine learning, statistics, a/b testing, seaborn, matplotlib, scikit-learn, sql.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with pyspark, sentence-transformers.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0009,Data Scientist,4,"scikit-learn, sql, machine learning, numpy, a/b testing, pandas, matplotlib, seaborn, statistics, python, tableau, sentence-transformers","Job Title: Associate Data Scientist
+Company: AstraLabs
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Associate Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in scikit-learn, sql, machine learning, numpy, a/b testing, pandas, matplotlib, seaborn, statistics, python.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with tableau, sentence-transformers.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0010,Data Scientist,4,"python, sql, a/b testing, scikit-learn, matplotlib, machine learning, statistics, sentence-transformers, pytorch","Job Title: Senior Data Scientist
+Company: FinStack
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in python, sql, a/b testing, scikit-learn, matplotlib, machine learning, statistics.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with sentence-transformers, pytorch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0011,Data Scientist,4,"scikit-learn, sql, matplotlib, seaborn, numpy, a/b testing, python, pytorch, tableau, aws, nlp","Job Title: Senior Data Scientist
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in scikit-learn, sql, matplotlib, seaborn, numpy, a/b testing, python.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with pytorch, tableau, aws, nlp.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0012,Data Scientist,5,"sql, machine learning, python, numpy, sentence-transformers, tableau","Job Title: Data Scientist
+Company: DataPulse
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in sql, machine learning, python, numpy.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with sentence-transformers, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0013,Data Scientist,1,"python, matplotlib, numpy, pandas, a/b testing, tableau, nlp","Job Title: Associate Data Scientist
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Associate Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in python, matplotlib, numpy, pandas, a/b testing.
+- M.Sc. in Applied Mathematics or equivalent practical experience.
+
+Preferred Skills
+- Experience with tableau, nlp.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0014,Data Scientist,2,"statistics, pandas, sql, machine learning, matplotlib, python, scikit-learn, seaborn, a/b testing, numpy, pyspark, sentence-transformers, feature engineering","Job Title: Associate Data Scientist
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Associate Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in statistics, pandas, sql, machine learning, matplotlib, python, scikit-learn, seaborn, a/b testing, numpy.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with pyspark, sentence-transformers, feature engineering.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0015,Data Scientist,1,"sql, seaborn, python, pandas, a/b testing, sentence-transformers, tableau, aws, xgboost","Job Title: Applied Data Scientist
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Applied Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in sql, seaborn, python, pandas, a/b testing.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with sentence-transformers, tableau, aws, xgboost.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0016,Data Scientist,4,"pandas, sql, machine learning, scikit-learn, python, statistics, seaborn, aws, pytorch","Job Title: Applied Data Scientist
+Company: Orbit AI
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Applied Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in pandas, sql, machine learning, scikit-learn, python, statistics, seaborn.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, pytorch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0017,Data Scientist,4,"statistics, sql, scikit-learn, pandas, machine learning, matplotlib, python, xgboost, pytorch","Job Title: Data Scientist
+Company: FinStack
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in statistics, sql, scikit-learn, pandas, machine learning, matplotlib, python.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with xgboost, pytorch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0018,Data Scientist,1,"python, a/b testing, scikit-learn, matplotlib, sql, statistics, xgboost, feature engineering, pyspark, tableau","Job Title: Associate Data Scientist
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Associate Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in python, a/b testing, scikit-learn, matplotlib, sql, statistics.
+- M.Sc. in Applied Mathematics or equivalent practical experience.
+
+Preferred Skills
+- Experience with xgboost, feature engineering, pyspark, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0019,Data Scientist,2,"sql, machine learning, pandas, python, matplotlib, scikit-learn, statistics, seaborn, a/b testing, aws, sentence-transformers, tableau, pyspark","Job Title: Data Scientist
+Company: AstraLabs
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in sql, machine learning, pandas, python, matplotlib, scikit-learn, statistics, seaborn, a/b testing.
+- Ph.D. in Quantitative Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, sentence-transformers, tableau, pyspark.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0020,Data Scientist,2,"a/b testing, matplotlib, sql, statistics, numpy, machine learning, pandas, feature engineering, sentence-transformers","Job Title: Senior Data Scientist
+Company: CloudScale
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Scientist.
+- Strong proficiency in a/b testing, matplotlib, sql, statistics, numpy, machine learning, pandas.
+- M.S. in Data Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with feature engineering, sentence-transformers.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0021,Machine Learning Engineer,4,"python, fastapi, mlops, nlp, scikit-learn, pytorch, bert, faiss","Job Title: AI/ML Engineer
+Company: Vertex Systems
+Experience Required: 4+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in python, fastapi, mlops, nlp, scikit-learn, pytorch.
+- B.S. in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with bert, faiss.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0022,Machine Learning Engineer,6,"mlops, nlp, pytorch, git, deep learning, python, docker, scikit-learn, fastapi, aws, bert","Job Title: AI/ML Engineer
+Company: Vertex Systems
+Experience Required: 6+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in mlops, nlp, pytorch, git, deep learning, python, docker, scikit-learn, fastapi.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, bert.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0023,Machine Learning Engineer,1,"fastapi, mlops, scikit-learn, python, docker, deep learning, hugging face, nlp, sentence-transformers, rag, xgboost, aws","Job Title: AI/ML Engineer
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in fastapi, mlops, scikit-learn, python, docker, deep learning, hugging face, nlp.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with sentence-transformers, rag, xgboost, aws.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0024,Machine Learning Engineer,6,"git, mlops, fastapi, pytorch, python, hugging face, deep learning, nlp, docker, mlflow, sentence-transformers, xgboost, rag","Job Title: AI/ML Engineer
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in git, mlops, fastapi, pytorch, python, hugging face, deep learning, nlp, docker.
+- B.S. in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with mlflow, sentence-transformers, xgboost, rag.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0025,Machine Learning Engineer,5,"scikit-learn, pytorch, fastapi, git, nlp, llm, kubernetes, faiss, spacy","Job Title: NLP Engineer
+Company: FinStack
+Experience Required: 5+ years
+
+About the Role
+We are hiring a NLP Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in scikit-learn, pytorch, fastapi, git, nlp.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with llm, kubernetes, faiss, spacy.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0026,Machine Learning Engineer,1,"mlops, python, docker, deep learning, scikit-learn, fastapi, xgboost, bert, llm, kubernetes","Job Title: AI/ML Engineer
+Company: NovaTech
+Experience Required: 1+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in mlops, python, docker, deep learning, scikit-learn, fastapi.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with xgboost, bert, llm, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0027,Machine Learning Engineer,1,"pytorch, scikit-learn, fastapi, hugging face, nlp, mlops, git, docker, deep learning, python, aws, kubernetes, sentence-transformers","Job Title: NLP Engineer
+Company: Orbit AI
+Experience Required: 1+ years
+
+About the Role
+We are hiring a NLP Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in pytorch, scikit-learn, fastapi, hugging face, nlp, mlops, git, docker, deep learning, python.
+- M.Tech in Machine Learning or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, kubernetes, sentence-transformers.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0028,Machine Learning Engineer,2,"pytorch, nlp, git, docker, mlops, deep learning, python, fastapi, scikit-learn, kubernetes, mlflow","Job Title: Machine Learning Engineer
+Company: AstraLabs
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Machine Learning Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in pytorch, nlp, git, docker, mlops, deep learning, python, fastapi, scikit-learn.
+- B.Tech in Artificial Intelligence or equivalent practical experience.
+
+Preferred Skills
+- Experience with kubernetes, mlflow.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0029,Machine Learning Engineer,3,"mlops, git, deep learning, scikit-learn, hugging face, fastapi, docker, python, pytorch, aws, bert, rag, faiss","Job Title: AI/ML Engineer
+Company: CoreGrid
+Experience Required: 3+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in mlops, git, deep learning, scikit-learn, hugging face, fastapi, docker, python, pytorch.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, bert, rag, faiss.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0030,Machine Learning Engineer,5,"docker, mlops, deep learning, hugging face, scikit-learn, nlp, fastapi, rag, kubernetes","Job Title: Senior ML Engineer
+Company: FinStack
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Senior ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in docker, mlops, deep learning, hugging face, scikit-learn, nlp, fastapi.
+- M.Tech in Machine Learning or equivalent practical experience.
+
+Preferred Skills
+- Experience with rag, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0031,Machine Learning Engineer,4,"scikit-learn, mlops, hugging face, python, bert, spacy, faiss","Job Title: AI/ML Engineer
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in scikit-learn, mlops, hugging face, python.
+- B.Tech in Artificial Intelligence or equivalent practical experience.
+
+Preferred Skills
+- Experience with bert, spacy, faiss.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0032,Machine Learning Engineer,5,"scikit-learn, python, deep learning, git, nlp, fastapi, pytorch, docker, aws, bert","Job Title: Senior ML Engineer
+Company: FinStack
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Senior ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in scikit-learn, python, deep learning, git, nlp, fastapi, pytorch, docker.
+- M.Tech in Machine Learning or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, bert.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0033,Machine Learning Engineer,2,"mlops, fastapi, pytorch, deep learning, python, nlp, hugging face, docker, git, scikit-learn, xgboost, llm","Job Title: Senior ML Engineer
+Company: CoreGrid
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in mlops, fastapi, pytorch, deep learning, python, nlp, hugging face, docker, git, scikit-learn.
+- M.Tech in Machine Learning or equivalent practical experience.
+
+Preferred Skills
+- Experience with xgboost, llm.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0034,Machine Learning Engineer,6,"pytorch, deep learning, mlops, fastapi, hugging face, docker, python, bert, llm, sentence-transformers","Job Title: AI/ML Engineer
+Company: Vertex Systems
+Experience Required: 6+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in pytorch, deep learning, mlops, fastapi, hugging face, docker, python.
+- M.Tech in Machine Learning or equivalent practical experience.
+
+Preferred Skills
+- Experience with bert, llm, sentence-transformers.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0035,Machine Learning Engineer,4,"python, scikit-learn, hugging face, mlops, docker, deep learning, rag, xgboost","Job Title: NLP Engineer
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a NLP Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in python, scikit-learn, hugging face, mlops, docker, deep learning.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with rag, xgboost.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0036,Machine Learning Engineer,6,"deep learning, nlp, mlops, python, aws, spacy, xgboost, llm","Job Title: Senior ML Engineer
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Senior ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in deep learning, nlp, mlops, python.
+- B.S. in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, spacy, xgboost, llm.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0037,Machine Learning Engineer,6,"git, mlops, python, nlp, docker, fastapi, kubernetes, mlflow, bert","Job Title: Machine Learning Engineer
+Company: DataPulse
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Machine Learning Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in git, mlops, python, nlp, docker, fastapi.
+- M.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with kubernetes, mlflow, bert.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0038,Machine Learning Engineer,4,"docker, mlops, pytorch, git, fastapi, scikit-learn, bert, aws, mlflow, spacy","Job Title: NLP Engineer
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a NLP Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in docker, mlops, pytorch, git, fastapi, scikit-learn.
+- B.S. in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with bert, aws, mlflow, spacy.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0039,Machine Learning Engineer,6,"mlops, fastapi, nlp, git, deep learning, docker, scikit-learn, hugging face, faiss, spacy","Job Title: AI/ML Engineer
+Company: Orbit AI
+Experience Required: 6+ years
+
+About the Role
+We are hiring a AI/ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in mlops, fastapi, nlp, git, deep learning, docker, scikit-learn, hugging face.
+- M.Tech in Machine Learning or equivalent practical experience.
+
+Preferred Skills
+- Experience with faiss, spacy.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0040,Machine Learning Engineer,1,"git, scikit-learn, mlops, python, kubernetes, faiss, llm, mlflow","Job Title: NLP Engineer
+Company: NovaTech
+Experience Required: 1+ years
+
+About the Role
+We are hiring a NLP Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Machine Learning Engineer.
+- Strong proficiency in git, scikit-learn, mlops, python.
+- B.S. in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with kubernetes, faiss, llm, mlflow.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0041,Backend Engineer,1,"linux, sql, git, docker, microservices, kubernetes, node.js, graphql","Job Title: Backend Engineer
+Company: AstraLabs
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Backend Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in linux, sql, git, docker.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, kubernetes, node.js, graphql.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0042,Backend Engineer,4,"rest api, git, postgresql, python, fastapi, docker, django, elasticsearch, graphql","Job Title: Senior Backend Developer
+Company: Vertex Systems
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in rest api, git, postgresql, python, fastapi, docker.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with django, elasticsearch, graphql.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0043,Backend Engineer,1,"python, fastapi, postgresql, linux, graphql, aws, microservices, ci/cd","Job Title: Senior Backend Developer
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in python, fastapi, postgresql, linux.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, aws, microservices, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0044,Backend Engineer,6,"redis, git, pytest, rest api, linux, python, postgresql, sql, docker, fastapi, graphql, django","Job Title: Senior Backend Developer
+Company: FinStack
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in redis, git, pytest, rest api, linux, python, postgresql, sql, docker, fastapi.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, django.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0045,Backend Engineer,4,"redis, python, linux, git, postgresql, docker, kubernetes, microservices","Job Title: API Platform Engineer
+Company: CoreGrid
+Experience Required: 4+ years
+
+About the Role
+We are hiring a API Platform Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in redis, python, linux, git, postgresql, docker.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with kubernetes, microservices.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0046,Backend Engineer,3,"git, pytest, postgresql, redis, docker, sql, django, graphql, microservices","Job Title: Software Engineer - Backend
+Company: Vertex Systems
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Software Engineer - Backend to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in git, pytest, postgresql, redis, docker, sql.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with django, graphql, microservices.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0047,Backend Engineer,5,"docker, rest api, python, linux, pytest, redis, sql, git, aws, elasticsearch","Job Title: Senior Backend Developer
+Company: AstraLabs
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in docker, rest api, python, linux, pytest, redis, sql, git.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0048,Backend Engineer,4,"linux, fastapi, git, sql, postgresql, redis, python, microservices, kafka, elasticsearch","Job Title: Software Engineer - Backend
+Company: CoreGrid
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Software Engineer - Backend to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in linux, fastapi, git, sql, postgresql, redis, python.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, kafka, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0049,Backend Engineer,1,"redis, fastapi, git, python, linux, pytest, kafka, ci/cd","Job Title: API Platform Engineer
+Company: CloudScale
+Experience Required: 1+ years
+
+About the Role
+We are hiring a API Platform Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in redis, fastapi, git, python, linux, pytest.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with kafka, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0050,Backend Engineer,6,"redis, postgresql, rest api, git, python, sql, pytest, microservices, graphql, kubernetes","Job Title: Senior Backend Developer
+Company: CoreGrid
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in redis, postgresql, rest api, git, python, sql, pytest.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, graphql, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0051,Backend Engineer,2,"git, sql, postgresql, docker, python, redis, pytest, rest api, fastapi, ci/cd, django","Job Title: Senior Backend Developer
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in git, sql, postgresql, docker, python, redis, pytest, rest api, fastapi.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with ci/cd, django.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0052,Backend Engineer,6,"git, redis, python, rest api, fastapi, postgresql, sql, pytest, elasticsearch, aws, ci/cd","Job Title: Senior Backend Developer
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in git, redis, python, rest api, fastapi, postgresql, sql, pytest.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with elasticsearch, aws, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0053,Backend Engineer,5,"fastapi, docker, pytest, python, git, rest api, graphql, django, aws","Job Title: Backend Engineer
+Company: Vertex Systems
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Backend Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in fastapi, docker, pytest, python, git, rest api.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, django, aws.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0054,Backend Engineer,6,"rest api, sql, redis, linux, git, ci/cd, graphql","Job Title: Senior Backend Developer
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in rest api, sql, redis, linux, git.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with ci/cd, graphql.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0055,Backend Engineer,4,"git, rest api, redis, docker, postgresql, sql, linux, microservices, kubernetes","Job Title: Senior Backend Developer
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in git, rest api, redis, docker, postgresql, sql, linux.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0056,Backend Engineer,1,"docker, python, redis, git, linux, fastapi, rest api, microservices, graphql","Job Title: Senior Backend Developer
+Company: DataPulse
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Backend Developer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in docker, python, redis, git, linux, fastapi, rest api.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, graphql.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0057,Backend Engineer,4,"rest api, docker, postgresql, linux, fastapi, sql, git, python, microservices, elasticsearch, node.js","Job Title: Software Engineer - Backend
+Company: NovaTech
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Software Engineer - Backend to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in rest api, docker, postgresql, linux, fastapi, sql, git, python.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, elasticsearch, node.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0058,Backend Engineer,6,"git, linux, redis, fastapi, postgresql, pytest, python, sql, docker, rest api, graphql, elasticsearch, django","Job Title: Backend Engineer
+Company: CloudScale
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Backend Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in git, linux, redis, fastapi, postgresql, pytest, python, sql, docker, rest api.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, elasticsearch, django.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0059,Backend Engineer,4,"redis, rest api, docker, linux, ci/cd, kubernetes","Job Title: API Platform Engineer
+Company: FinStack
+Experience Required: 4+ years
+
+About the Role
+We are hiring a API Platform Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in redis, rest api, docker, linux.
+- B.Tech in Information Technology or equivalent practical experience.
+
+Preferred Skills
+- Experience with ci/cd, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0060,Backend Engineer,6,"docker, rest api, sql, linux, fastapi, redis, postgresql, pytest, git, node.js, aws, elasticsearch, django","Job Title: Backend Engineer
+Company: NovaTech
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Backend Engineer to design, build, and scale high-impact initiatives in our Backend Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Backend Engineer.
+- Strong proficiency in docker, rest api, sql, linux, fastapi, redis, postgresql, pytest, git.
+- M.S. in Software Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with node.js, aws, elasticsearch, django.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0061,Frontend Developer,3,"react, rest api, html, javascript, tailwind css, typescript, css, docker, vue.js, next.js","Job Title: Frontend Developer
+Company: FinStack
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in react, rest api, html, javascript, tailwind css, typescript, css.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, vue.js, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0062,Frontend Developer,2,"react, typescript, css, rest api, html, javascript, pytest, vue.js, selenium, next.js","Job Title: Senior Frontend Engineer
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Frontend Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in react, typescript, css, rest api, html, javascript.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with pytest, vue.js, selenium, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0063,Frontend Developer,1,"react, css, typescript, git, javascript, tailwind css, html, graphql, next.js","Job Title: Frontend Developer
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in react, css, typescript, git, javascript, tailwind css, html.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0064,Frontend Developer,2,"react, javascript, rest api, git, html, docker, pytest, next.js","Job Title: Frontend Developer
+Company: NovaTech
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in react, javascript, rest api, git, html.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, pytest, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0065,Frontend Developer,6,"typescript, javascript, css, rest api, react, git, tailwind css, vue.js, graphql, next.js","Job Title: Frontend Developer
+Company: CoreGrid
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in typescript, javascript, css, rest api, react, git, tailwind css.
+- B.Tech in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with vue.js, graphql, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0066,Frontend Developer,3,"typescript, css, rest api, javascript, html, docker, agile, selenium","Job Title: React Engineer
+Company: FinStack
+Experience Required: 3+ years
+
+About the Role
+We are hiring a React Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in typescript, css, rest api, javascript, html.
+- B.Tech in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, agile, selenium.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0067,Frontend Developer,3,"rest api, tailwind css, css, react, javascript, html, pytest, ci/cd","Job Title: React Engineer
+Company: Vertex Systems
+Experience Required: 3+ years
+
+About the Role
+We are hiring a React Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in rest api, tailwind css, css, react, javascript, html.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with pytest, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0068,Frontend Developer,2,"git, rest api, react, tailwind css, docker, pytest, next.js, graphql","Job Title: Senior Frontend Engineer
+Company: Orbit AI
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Frontend Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in git, rest api, react, tailwind css.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, pytest, next.js, graphql.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0069,Frontend Developer,4,"rest api, react, javascript, git, css, tailwind css, typescript, selenium, docker, next.js","Job Title: Frontend Developer
+Company: Orbit AI
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in rest api, react, javascript, git, css, tailwind css, typescript.
+- B.Tech in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with selenium, docker, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0070,Frontend Developer,3,"tailwind css, css, react, javascript, selenium, docker, agile","Job Title: Frontend Developer
+Company: Vertex Systems
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in tailwind css, css, react, javascript.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with selenium, docker, agile.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0071,Frontend Developer,3,"html, tailwind css, rest api, css, typescript, git, javascript, react, docker, vue.js, pytest, selenium","Job Title: Frontend Developer
+Company: NovaTech
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in html, tailwind css, rest api, css, typescript, git, javascript, react.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, vue.js, pytest, selenium.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0072,Frontend Developer,5,"typescript, html, css, rest api, javascript, tailwind css, git, docker, vue.js, graphql","Job Title: Frontend Developer
+Company: Vertex Systems
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in typescript, html, css, rest api, javascript, tailwind css, git.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, vue.js, graphql.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0073,Frontend Developer,4,"html, typescript, javascript, git, docker, ci/cd","Job Title: Frontend Developer
+Company: CoreGrid
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Frontend Developer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in html, typescript, javascript, git.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0074,Frontend Developer,4,"css, javascript, tailwind css, rest api, ci/cd, vue.js, next.js, pytest","Job Title: Senior Frontend Engineer
+Company: DataPulse
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Senior Frontend Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in css, javascript, tailwind css, rest api.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with ci/cd, vue.js, next.js, pytest.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0075,Frontend Developer,1,"tailwind css, html, react, javascript, typescript, rest api, git, graphql, docker, next.js","Job Title: UI Software Engineer
+Company: AstraLabs
+Experience Required: 1+ years
+
+About the Role
+We are hiring a UI Software Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in tailwind css, html, react, javascript, typescript, rest api, git.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, docker, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0076,Frontend Developer,1,"rest api, typescript, html, react, tailwind css, javascript, css, git, vue.js, pytest, next.js","Job Title: React Engineer
+Company: FinStack
+Experience Required: 1+ years
+
+About the Role
+We are hiring a React Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in rest api, typescript, html, react, tailwind css, javascript, css, git.
+- B.Tech in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with vue.js, pytest, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0077,Frontend Developer,3,"typescript, rest api, css, react, git, agile, docker, next.js","Job Title: UI Software Engineer
+Company: AstraLabs
+Experience Required: 3+ years
+
+About the Role
+We are hiring a UI Software Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in typescript, rest api, css, react, git.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with agile, docker, next.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0078,Frontend Developer,1,"react, typescript, tailwind css, html, javascript, git, css, rest api, docker, vue.js","Job Title: Senior Frontend Engineer
+Company: DataPulse
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Frontend Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in react, typescript, tailwind css, html, javascript, git, css, rest api.
+- B.Tech in Computer Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, vue.js.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0079,Frontend Developer,3,"tailwind css, typescript, rest api, git, agile, vue.js, selenium","Job Title: UI Software Engineer
+Company: Orbit AI
+Experience Required: 3+ years
+
+About the Role
+We are hiring a UI Software Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in tailwind css, typescript, rest api, git.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with agile, vue.js, selenium.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0080,Frontend Developer,1,"typescript, html, css, git, graphql, ci/cd","Job Title: UI Software Engineer
+Company: FinStack
+Experience Required: 1+ years
+
+About the Role
+We are hiring a UI Software Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Frontend Developer.
+- Strong proficiency in typescript, html, css, git.
+- B.A. in Interactive Media or equivalent practical experience.
+
+Preferred Skills
+- Experience with graphql, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0081,Data Analyst,1,"data analysis, sql, pandas, tableau, python, seaborn, bigquery","Job Title: Senior Analytics Specialist
+Company: Vertex Systems
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Analytics Specialist to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in data analysis, sql, pandas, tableau, python.
+- B.S. in Business Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with seaborn, bigquery.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0082,Data Analyst,1,"power bi, sql, tableau, excel, git, bigquery, dbt","Job Title: Product Data Analyst
+Company: NovaTech
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in power bi, sql, tableau, excel.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, bigquery, dbt.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0083,Data Analyst,1,"power bi, excel, pandas, sql, snowflake, git, bigquery, etl","Job Title: Business Intelligence Analyst
+Company: Orbit AI
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Business Intelligence Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in power bi, excel, pandas, sql.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with snowflake, git, bigquery, etl.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0084,Data Analyst,5,"sql, matplotlib, pandas, python, data analysis, tableau, git, a/b testing, etl, dbt","Job Title: Data Analyst
+Company: Orbit AI
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in sql, matplotlib, pandas, python, data analysis, tableau.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, a/b testing, etl, dbt.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0085,Data Analyst,6,"matplotlib, pandas, tableau, power bi, excel, a/b testing, snowflake, etl","Job Title: Product Data Analyst
+Company: Vertex Systems
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in matplotlib, pandas, tableau, power bi, excel.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with a/b testing, snowflake, etl.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0086,Data Analyst,1,"excel, tableau, power bi, data analysis, matplotlib, pandas, sql, git, etl, bigquery","Job Title: Product Data Analyst
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in excel, tableau, power bi, data analysis, matplotlib, pandas, sql.
+- B.S. in Business Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, etl, bigquery.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0087,Data Analyst,3,"sql, excel, python, tableau, pandas, matplotlib, snowflake, bigquery, seaborn, a/b testing","Job Title: Data Analyst
+Company: NovaTech
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in sql, excel, python, tableau, pandas, matplotlib.
+- B.S. in Business Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with snowflake, bigquery, seaborn, a/b testing.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0088,Data Analyst,3,"pandas, python, excel, matplotlib, sql, power bi, data analysis, tableau, dbt, seaborn","Job Title: Product Data Analyst
+Company: CoreGrid
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in pandas, python, excel, matplotlib, sql, power bi, data analysis, tableau.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with dbt, seaborn.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0089,Data Analyst,6,"tableau, matplotlib, data analysis, excel, python, sql, git, snowflake, seaborn","Job Title: Business Intelligence Analyst
+Company: Vertex Systems
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Business Intelligence Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in tableau, matplotlib, data analysis, excel, python, sql.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, snowflake, seaborn.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0090,Data Analyst,2,"sql, python, data analysis, matplotlib, pandas, excel, power bi, tableau, a/b testing, seaborn, etl","Job Title: Product Data Analyst
+Company: Orbit AI
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in sql, python, data analysis, matplotlib, pandas, excel, power bi, tableau.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with a/b testing, seaborn, etl.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0091,Data Analyst,3,"python, excel, tableau, data analysis, sql, matplotlib, pandas, a/b testing, git, bigquery, etl","Job Title: Product Data Analyst
+Company: CloudScale
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in python, excel, tableau, data analysis, sql, matplotlib, pandas.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with a/b testing, git, bigquery, etl.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0092,Data Analyst,6,"excel, matplotlib, sql, power bi, tableau, data analysis, python, pandas, dbt, bigquery, snowflake, a/b testing","Job Title: Product Data Analyst
+Company: NovaTech
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in excel, matplotlib, sql, power bi, tableau, data analysis, python, pandas.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with dbt, bigquery, snowflake, a/b testing.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0093,Data Analyst,1,"python, power bi, sql, pandas, matplotlib, a/b testing, git","Job Title: Senior Analytics Specialist
+Company: Orbit AI
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Analytics Specialist to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in python, power bi, sql, pandas, matplotlib.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with a/b testing, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0094,Data Analyst,1,"python, excel, pandas, matplotlib, a/b testing, bigquery, dbt, snowflake","Job Title: Data Analyst
+Company: DataPulse
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in python, excel, pandas, matplotlib.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with a/b testing, bigquery, dbt, snowflake.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0095,Data Analyst,3,"power bi, excel, matplotlib, data analysis, git, dbt, etl","Job Title: Data Analyst
+Company: CloudScale
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in power bi, excel, matplotlib, data analysis.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, dbt, etl.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0096,Data Analyst,1,"tableau, sql, pandas, data analysis, power bi, python, matplotlib, seaborn, etl","Job Title: Senior Analytics Specialist
+Company: AstraLabs
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Analytics Specialist to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in tableau, sql, pandas, data analysis, power bi, python, matplotlib.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with seaborn, etl.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0097,Data Analyst,6,"power bi, matplotlib, sql, excel, data analysis, pandas, python, tableau, dbt, etl, snowflake","Job Title: Data Analyst
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in power bi, matplotlib, sql, excel, data analysis, pandas, python, tableau.
+- B.S. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with dbt, etl, snowflake.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0098,Data Analyst,6,"excel, sql, python, power bi, matplotlib, data analysis, tableau, pandas, etl, git","Job Title: Data Analyst
+Company: Vertex Systems
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in excel, sql, python, power bi, matplotlib, data analysis, tableau, pandas.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with etl, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0099,Data Analyst,1,"tableau, power bi, matplotlib, sql, excel, python, pandas, data analysis, a/b testing, git, snowflake, dbt","Job Title: Product Data Analyst
+Company: CloudScale
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in tableau, power bi, matplotlib, sql, excel, python, pandas, data analysis.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with a/b testing, git, snowflake, dbt.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0100,Data Analyst,1,"data analysis, sql, matplotlib, power bi, pandas, excel, etl, bigquery, dbt, seaborn","Job Title: Product Data Analyst
+Company: DataPulse
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Data Analyst.
+- Strong proficiency in data analysis, sql, matplotlib, power bi, pandas, excel.
+- M.S. in Analytics or equivalent practical experience.
+
+Preferred Skills
+- Experience with etl, bigquery, dbt, seaborn.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0101,DevOps & Cloud Engineer,1,"git, ci/cd, terraform, bash, kubernetes, aws, linux, docker, azure, elasticsearch, gcp, redis","Job Title: Platform Engineer
+Company: NovaTech
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Platform Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in git, ci/cd, terraform, bash, kubernetes, aws, linux, docker.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, elasticsearch, gcp, redis.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0102,DevOps & Cloud Engineer,3,"ci/cd, git, docker, aws, linux, bash, kubernetes, terraform, microservices, gcp, azure","Job Title: Site Reliability Engineer
+Company: FinStack
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Site Reliability Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in ci/cd, git, docker, aws, linux, bash, kubernetes, terraform.
+- B.Tech in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, gcp, azure.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0103,DevOps & Cloud Engineer,2,"aws, bash, terraform, docker, ci/cd, linux, gcp, nginx, microservices","Job Title: DevOps Engineer
+Company: Vertex Systems
+Experience Required: 2+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in aws, bash, terraform, docker, ci/cd, linux.
+- B.Tech in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with gcp, nginx, microservices.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0104,DevOps & Cloud Engineer,5,"kubernetes, linux, aws, docker, git, ci/cd, azure, microservices","Job Title: DevOps Engineer
+Company: CoreGrid
+Experience Required: 5+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in kubernetes, linux, aws, docker, git, ci/cd.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, microservices.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0105,DevOps & Cloud Engineer,6,"aws, ci/cd, terraform, bash, gcp, python, redis","Job Title: DevOps Engineer
+Company: NovaTech
+Experience Required: 6+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in aws, ci/cd, terraform, bash.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with gcp, python, redis.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0106,DevOps & Cloud Engineer,2,"kubernetes, aws, git, terraform, nginx, gcp, elasticsearch","Job Title: Platform Engineer
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Platform Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in kubernetes, aws, git, terraform.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with nginx, gcp, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0107,DevOps & Cloud Engineer,6,"bash, kubernetes, linux, ci/cd, terraform, docker, microservices, gcp, python, elasticsearch","Job Title: DevOps Engineer
+Company: FinStack
+Experience Required: 6+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in bash, kubernetes, linux, ci/cd, terraform, docker.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, gcp, python, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0108,DevOps & Cloud Engineer,2,"aws, docker, git, terraform, ci/cd, bash, kubernetes, azure, microservices, redis","Job Title: Platform Engineer
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Platform Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in aws, docker, git, terraform, ci/cd, bash, kubernetes.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, microservices, redis.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0109,DevOps & Cloud Engineer,4,"aws, ci/cd, linux, docker, bash, git, terraform, microservices, azure","Job Title: DevOps Engineer
+Company: FinStack
+Experience Required: 4+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in aws, ci/cd, linux, docker, bash, git, terraform.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with microservices, azure.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0110,DevOps & Cloud Engineer,2,"git, ci/cd, docker, aws, bash, azure, redis","Job Title: Site Reliability Engineer
+Company: NovaTech
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Site Reliability Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in git, ci/cd, docker, aws, bash.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, redis.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0111,DevOps & Cloud Engineer,6,"docker, terraform, aws, ci/cd, git, linux, azure, microservices, redis, python","Job Title: Platform Engineer
+Company: NovaTech
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Platform Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in docker, terraform, aws, ci/cd, git, linux.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, microservices, redis, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0112,DevOps & Cloud Engineer,6,"kubernetes, ci/cd, git, aws, terraform, bash, linux, python, azure, gcp, nginx","Job Title: Cloud Infrastructure Engineer
+Company: CoreGrid
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Cloud Infrastructure Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in kubernetes, ci/cd, git, aws, terraform, bash, linux.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with python, azure, gcp, nginx.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0113,DevOps & Cloud Engineer,5,"kubernetes, linux, git, terraform, docker, bash, ci/cd, azure, python, elasticsearch","Job Title: Site Reliability Engineer
+Company: CloudScale
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Site Reliability Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in kubernetes, linux, git, terraform, docker, bash, ci/cd.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, python, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0114,DevOps & Cloud Engineer,6,"kubernetes, aws, git, docker, linux, bash, terraform, gcp, elasticsearch, microservices, redis","Job Title: Site Reliability Engineer
+Company: DataPulse
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Site Reliability Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in kubernetes, aws, git, docker, linux, bash, terraform.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with gcp, elasticsearch, microservices, redis.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0115,DevOps & Cloud Engineer,3,"linux, kubernetes, terraform, git, gcp, elasticsearch, microservices, python","Job Title: Site Reliability Engineer
+Company: NovaTech
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Site Reliability Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in linux, kubernetes, terraform, git.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with gcp, elasticsearch, microservices, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0116,DevOps & Cloud Engineer,5,"terraform, ci/cd, aws, docker, git, bash, kubernetes, linux, azure, elasticsearch","Job Title: Platform Engineer
+Company: AstraLabs
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Platform Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in terraform, ci/cd, aws, docker, git, bash, kubernetes, linux.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0117,DevOps & Cloud Engineer,2,"bash, terraform, kubernetes, docker, aws, azure, elasticsearch","Job Title: Site Reliability Engineer
+Company: Vertex Systems
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Site Reliability Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in bash, terraform, kubernetes, docker, aws.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, elasticsearch.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0118,DevOps & Cloud Engineer,5,"git, kubernetes, aws, terraform, nginx, gcp, python","Job Title: DevOps Engineer
+Company: DataPulse
+Experience Required: 5+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in git, kubernetes, aws, terraform.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with nginx, gcp, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0119,DevOps & Cloud Engineer,6,"terraform, git, bash, ci/cd, linux, docker, kubernetes, aws, redis, gcp, elasticsearch, python","Job Title: DevOps Engineer
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in terraform, git, bash, ci/cd, linux, docker, kubernetes, aws.
+- B.S. in Network Engineering or equivalent practical experience.
+
+Preferred Skills
+- Experience with redis, gcp, elasticsearch, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0120,DevOps & Cloud Engineer,5,"git, ci/cd, bash, aws, azure, nginx, redis","Job Title: DevOps Engineer
+Company: DataPulse
+Experience Required: 5+ years
+
+About the Role
+We are hiring a DevOps Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in DevOps & Cloud Engineer.
+- Strong proficiency in git, ci/cd, bash, aws.
+- B.S. in Information Systems or equivalent practical experience.
+
+Preferred Skills
+- Experience with azure, nginx, redis.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0121,Product Manager,1,"sql, agile, jira, product management, llm, excel, tableau, python","Job Title: Technical Product Manager
+Company: Vertex Systems
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in sql, agile, jira, product management.
+- M.B.A. or equivalent practical experience.
+
+Preferred Skills
+- Experience with llm, excel, tableau, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0122,Product Manager,4,"product management, data analysis, jira, agile, sql, power bi, llm, rest api, tableau","Job Title: Technical Product Manager
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in product management, data analysis, jira, agile, sql.
+- M.B.A. or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, llm, rest api, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0123,Product Manager,6,"agile, product management, a/b testing, jira, sql, power bi, rest api","Job Title: Senior Product Manager
+Company: Vertex Systems
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Senior Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in agile, product management, a/b testing, jira, sql.
+- B.A. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, rest api.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0124,Product Manager,6,"a/b testing, jira, data analysis, product management, power bi, rest api, tableau, excel","Job Title: Associate Product Manager
+Company: FinStack
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Associate Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in a/b testing, jira, data analysis, product management.
+- B.S. in Engineering Management or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, rest api, tableau, excel.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0125,Product Manager,1,"jira, data analysis, a/b testing, product management, agile, tableau, excel","Job Title: Senior Product Manager
+Company: AstraLabs
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Senior Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in jira, data analysis, a/b testing, product management, agile.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with tableau, excel.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0126,Product Manager,1,"sql, agile, jira, product management, excel, tableau, power bi","Job Title: Technical Product Manager
+Company: Orbit AI
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in sql, agile, jira, product management.
+- B.A. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with excel, tableau, power bi.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0127,Product Manager,1,"data analysis, jira, product management, sql, agile, a/b testing, rest api, llm, tableau, power bi","Job Title: Associate Product Manager
+Company: DataPulse
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Associate Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in data analysis, jira, product management, sql, agile, a/b testing.
+- B.S. in Engineering Management or equivalent practical experience.
+
+Preferred Skills
+- Experience with rest api, llm, tableau, power bi.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0128,Product Manager,6,"data analysis, a/b testing, sql, product management, jira, agile, tableau, power bi","Job Title: Associate Product Manager
+Company: CloudScale
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Associate Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in data analysis, a/b testing, sql, product management, jira, agile.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with tableau, power bi.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0129,Product Manager,6,"sql, data analysis, agile, product management, power bi, tableau","Job Title: Technical Product Manager
+Company: AstraLabs
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in sql, data analysis, agile, product management.
+- M.B.A. or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0130,Product Manager,1,"sql, data analysis, a/b testing, agile, product management, jira, power bi, excel, llm, rest api","Job Title: Technical Product Manager
+Company: CloudScale
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in sql, data analysis, a/b testing, agile, product management, jira.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, excel, llm, rest api.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0131,Product Manager,3,"a/b testing, data analysis, sql, jira, agile, power bi, tableau","Job Title: Associate Product Manager
+Company: CoreGrid
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Associate Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in a/b testing, data analysis, sql, jira, agile.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0132,Product Manager,3,"a/b testing, data analysis, jira, product management, agile, power bi, tableau","Job Title: Associate Product Manager
+Company: CoreGrid
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Associate Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in a/b testing, data analysis, jira, product management, agile.
+- M.B.A. or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0133,Product Manager,3,"product management, data analysis, jira, sql, agile, power bi, rest api, python, tableau","Job Title: Technical Product Manager
+Company: AstraLabs
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in product management, data analysis, jira, sql, agile.
+- B.S. in Engineering Management or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, rest api, python, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0134,Product Manager,3,"data analysis, a/b testing, jira, agile, sql, python, tableau","Job Title: Senior Product Manager
+Company: DataPulse
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Senior Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in data analysis, a/b testing, jira, agile, sql.
+- M.B.A. or equivalent practical experience.
+
+Preferred Skills
+- Experience with python, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0135,Product Manager,2,"sql, data analysis, product management, agile, llm, python","Job Title: Senior Product Manager
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in sql, data analysis, product management, agile.
+- B.A. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with llm, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0136,Product Manager,6,"data analysis, agile, jira, product management, a/b testing, sql, power bi, excel, tableau","Job Title: Product Manager
+Company: FinStack
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in data analysis, agile, jira, product management, a/b testing, sql.
+- M.B.A. or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, excel, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0137,Product Manager,2,"a/b testing, agile, product management, sql, jira, data analysis, excel, python, llm, power bi","Job Title: Senior Product Manager
+Company: Orbit AI
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Senior Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in a/b testing, agile, product management, sql, jira, data analysis.
+- B.A. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with excel, python, llm, power bi.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0138,Product Manager,1,"sql, data analysis, a/b testing, product management, power bi, excel, tableau, python","Job Title: Technical Product Manager
+Company: DataPulse
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in sql, data analysis, a/b testing, product management.
+- B.A. in Economics or equivalent practical experience.
+
+Preferred Skills
+- Experience with power bi, excel, tableau, python.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0139,Product Manager,4,"a/b testing, sql, data analysis, jira, agile, product management, llm, tableau","Job Title: Associate Product Manager
+Company: DataPulse
+Experience Required: 4+ years
+
+About the Role
+We are hiring a Associate Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in a/b testing, sql, data analysis, jira, agile, product management.
+- B.S. in Engineering Management or equivalent practical experience.
+
+Preferred Skills
+- Experience with llm, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0140,Product Manager,3,"agile, jira, a/b testing, data analysis, sql, product management, llm, excel, power bi, tableau","Job Title: Product Manager
+Company: Orbit AI
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Product Manager.
+- Strong proficiency in agile, jira, a/b testing, data analysis, sql, product management.
+- B.S. in Engineering Management or equivalent practical experience.
+
+Preferred Skills
+- Experience with llm, excel, power bi, tableau.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0141,Cybersecurity Analyst,1,"siem, cybersecurity, oauth, bash, kubernetes, docker, sql, git","Job Title: Security Operations Engineer
+Company: CoreGrid
+Experience Required: 1+ years
+
+About the Role
+We are hiring a Security Operations Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in siem, cybersecurity, oauth, bash.
+- B.S. in Cybersecurity or equivalent practical experience.
+
+Preferred Skills
+- Experience with kubernetes, docker, sql, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0142,Cybersecurity Analyst,3,"oauth, cybersecurity, bash, python, siem, linux, docker, git, aws, ci/cd","Job Title: Cybersecurity Analyst
+Company: AstraLabs
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in oauth, cybersecurity, bash, python, siem, linux.
+- B.S. in Cybersecurity or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, git, aws, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0143,Cybersecurity Analyst,6,"cybersecurity, python, bash, siem, docker, ci/cd, aws","Job Title: Application Security Engineer
+Company: CoreGrid
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Application Security Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in cybersecurity, python, bash, siem.
+- B.S. in Cybersecurity or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, ci/cd, aws.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0144,Cybersecurity Analyst,4,"cybersecurity, linux, bash, python, ci/cd, kubernetes, git","Job Title: SOC Analyst
+Company: CloudScale
+Experience Required: 4+ years
+
+About the Role
+We are hiring a SOC Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in cybersecurity, linux, bash, python.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with ci/cd, kubernetes, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0145,Cybersecurity Analyst,2,"cybersecurity, oauth, linux, siem, python, bash, docker, kubernetes, ci/cd","Job Title: Security Operations Engineer
+Company: Orbit AI
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Security Operations Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in cybersecurity, oauth, linux, siem, python, bash.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, kubernetes, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0146,Cybersecurity Analyst,2,"linux, python, bash, siem, docker, ci/cd, git, aws","Job Title: Security Operations Engineer
+Company: Vertex Systems
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Security Operations Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in linux, python, bash, siem.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, ci/cd, git, aws.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0147,Cybersecurity Analyst,6,"linux, siem, bash, cybersecurity, oauth, python, aws, ci/cd, kubernetes","Job Title: Application Security Engineer
+Company: CoreGrid
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Application Security Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in linux, siem, bash, cybersecurity, oauth, python.
+- B.S. in Cybersecurity or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, ci/cd, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0148,Cybersecurity Analyst,1,"oauth, python, cybersecurity, siem, sql, ci/cd","Job Title: SOC Analyst
+Company: Orbit AI
+Experience Required: 1+ years
+
+About the Role
+We are hiring a SOC Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in oauth, python, cybersecurity, siem.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with sql, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0149,Cybersecurity Analyst,2,"cybersecurity, bash, oauth, linux, python, sql, aws","Job Title: Cybersecurity Analyst
+Company: DataPulse
+Experience Required: 2+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in cybersecurity, bash, oauth, linux, python.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with sql, aws.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0150,Cybersecurity Analyst,6,"python, bash, siem, oauth, sql, git, docker","Job Title: Security Operations Engineer
+Company: DataPulse
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Security Operations Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in python, bash, siem, oauth.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with sql, git, docker.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0151,Cybersecurity Analyst,2,"linux, bash, oauth, cybersecurity, git, ci/cd","Job Title: SOC Analyst
+Company: FinStack
+Experience Required: 2+ years
+
+About the Role
+We are hiring a SOC Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in linux, bash, oauth, cybersecurity.
+- B.S. in Cybersecurity or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0152,Cybersecurity Analyst,3,"siem, oauth, linux, bash, git, docker, ci/cd, kubernetes","Job Title: Cybersecurity Analyst
+Company: FinStack
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in siem, oauth, linux, bash.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with git, docker, ci/cd, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0153,Cybersecurity Analyst,4,"oauth, siem, linux, python, aws, sql, docker, kubernetes","Job Title: SOC Analyst
+Company: NovaTech
+Experience Required: 4+ years
+
+About the Role
+We are hiring a SOC Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 4+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in oauth, siem, linux, python.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, sql, docker, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0154,Cybersecurity Analyst,1,"cybersecurity, oauth, bash, linux, siem, python, aws, docker, git","Job Title: SOC Analyst
+Company: Vertex Systems
+Experience Required: 1+ years
+
+About the Role
+We are hiring a SOC Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 1+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in cybersecurity, oauth, bash, linux, siem, python.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, docker, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0155,Cybersecurity Analyst,5,"cybersecurity, oauth, siem, bash, python, aws, docker, sql, git","Job Title: Application Security Engineer
+Company: Vertex Systems
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Application Security Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in cybersecurity, oauth, siem, bash, python.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, docker, sql, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0156,Cybersecurity Analyst,6,"linux, oauth, python, siem, bash, aws, kubernetes, ci/cd","Job Title: Cybersecurity Analyst
+Company: FinStack
+Experience Required: 6+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 6+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in linux, oauth, python, siem, bash.
+- M.S. in Information Security or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, kubernetes, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0157,Cybersecurity Analyst,3,"oauth, cybersecurity, linux, siem, bash, aws, sql, kubernetes","Job Title: Cybersecurity Analyst
+Company: AstraLabs
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in oauth, cybersecurity, linux, siem, bash.
+- B.S. in Cybersecurity or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, sql, kubernetes.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0158,Cybersecurity Analyst,3,"siem, cybersecurity, oauth, bash, linux, docker, ci/cd, kubernetes, git","Job Title: Cybersecurity Analyst
+Company: AstraLabs
+Experience Required: 3+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 3+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in siem, cybersecurity, oauth, bash, linux.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, ci/cd, kubernetes, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0159,Cybersecurity Analyst,2,"python, cybersecurity, linux, oauth, docker, sql, git","Job Title: SOC Analyst
+Company: AstraLabs
+Experience Required: 2+ years
+
+About the Role
+We are hiring a SOC Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 2+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in python, cybersecurity, linux, oauth.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with docker, sql, git.
+- Clear communication, ownership, and collaborative engineering mindset.
+"
+JD_0160,Cybersecurity Analyst,5,"python, cybersecurity, linux, siem, oauth, bash, aws, docker, ci/cd","Job Title: Cybersecurity Analyst
+Company: CloudScale
+Experience Required: 5+ years
+
+About the Role
+We are hiring a Cybersecurity Analyst to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.
+
+Required Qualifications
+- 5+ years of hands-on industry experience in Cybersecurity Analyst.
+- Strong proficiency in python, cybersecurity, linux, siem, oauth, bash.
+- B.S. in Computer Science or equivalent practical experience.
+
+Preferred Skills
+- Experience with aws, docker, ci/cd.
+- Clear communication, ownership, and collaborative engineering mindset.
+"

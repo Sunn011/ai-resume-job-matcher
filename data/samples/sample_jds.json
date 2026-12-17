@@ -1,0 +1,58 @@
+[
+  {
+    "jd_id": "JD_9001",
+    "category": "Data Scientist",
+    "required_years": 4,
+    "required_skills": "a/b testing, pandas, sql, machine learning, scikit-learn, nlp, sentence-transformers, pytorch, tableau",
+    "jd_text": "Job Title: Senior Data Scientist\nCompany: NovaTech\nExperience Required: 4+ years\n\nAbout the Role\nWe are hiring a Senior Data Scientist to design, build, and scale high-impact initiatives in our Data Scientist team.\n\nRequired Qualifications\n- 4+ years of hands-on industry experience in Data Scientist.\n- Strong proficiency in a/b testing, pandas, sql, machine learning, scikit-learn.\n- B.S. in Statistics or equivalent practical experience.\n\nPreferred Skills\n- Experience with nlp, sentence-transformers, pytorch, tableau.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9002",
+    "category": "Machine Learning Engineer",
+    "required_years": 2,
+    "required_skills": "deep learning, fastapi, pytorch, git, hugging face, python, docker, mlops, scikit-learn, nlp, spacy, rag, bert",
+    "jd_text": "Job Title: Senior ML Engineer\nCompany: AstraLabs\nExperience Required: 2+ years\n\nAbout the Role\nWe are hiring a Senior ML Engineer to design, build, and scale high-impact initiatives in our Machine Learning Engineer team.\n\nRequired Qualifications\n- 2+ years of hands-on industry experience in Machine Learning Engineer.\n- Strong proficiency in deep learning, fastapi, pytorch, git, hugging face, python, docker, mlops, scikit-learn, nlp.\n- M.S. in Computer Science or equivalent practical experience.\n\nPreferred Skills\n- Experience with spacy, rag, bert.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9003",
+    "category": "Backend Engineer",
+    "required_years": 1,
+    "required_skills": "rest api, docker, fastapi, redis, git, linux, python, pytest, sql, node.js, ci/cd, microservices",
+    "jd_text": "Job Title: Software Engineer - Backend\nCompany: Vertex Systems\nExperience Required: 1+ years\n\nAbout the Role\nWe are hiring a Software Engineer - Backend to design, build, and scale high-impact initiatives in our Backend Engineer team.\n\nRequired Qualifications\n- 1+ years of hands-on industry experience in Backend Engineer.\n- Strong proficiency in rest api, docker, fastapi, redis, git, linux, python, pytest, sql.\n- B.Tech in Information Technology or equivalent practical experience.\n\nPreferred Skills\n- Experience with node.js, ci/cd, microservices.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9004",
+    "category": "Frontend Developer",
+    "required_years": 5,
+    "required_skills": "tailwind css, typescript, javascript, react, css, html, graphql, agile, vue.js, selenium",
+    "jd_text": "Job Title: React Engineer\nCompany: CloudScale\nExperience Required: 5+ years\n\nAbout the Role\nWe are hiring a React Engineer to design, build, and scale high-impact initiatives in our Frontend Developer team.\n\nRequired Qualifications\n- 5+ years of hands-on industry experience in Frontend Developer.\n- Strong proficiency in tailwind css, typescript, javascript, react, css, html.\n- B.Tech in Computer Engineering or equivalent practical experience.\n\nPreferred Skills\n- Experience with graphql, agile, vue.js, selenium.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9005",
+    "category": "Data Analyst",
+    "required_years": 1,
+    "required_skills": "excel, pandas, power bi, tableau, sql, seaborn, etl, bigquery",
+    "jd_text": "Job Title: Product Data Analyst\nCompany: Vertex Systems\nExperience Required: 1+ years\n\nAbout the Role\nWe are hiring a Product Data Analyst to design, build, and scale high-impact initiatives in our Data Analyst team.\n\nRequired Qualifications\n- 1+ years of hands-on industry experience in Data Analyst.\n- Strong proficiency in excel, pandas, power bi, tableau, sql.\n- B.S. in Economics or equivalent practical experience.\n\nPreferred Skills\n- Experience with seaborn, etl, bigquery.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9006",
+    "category": "DevOps & Cloud Engineer",
+    "required_years": 6,
+    "required_skills": "docker, kubernetes, ci/cd, linux, aws, nginx, elasticsearch",
+    "jd_text": "Job Title: Platform Engineer\nCompany: FinStack\nExperience Required: 6+ years\n\nAbout the Role\nWe are hiring a Platform Engineer to design, build, and scale high-impact initiatives in our DevOps & Cloud Engineer team.\n\nRequired Qualifications\n- 6+ years of hands-on industry experience in DevOps & Cloud Engineer.\n- Strong proficiency in docker, kubernetes, ci/cd, linux, aws.\n- B.Tech in Computer Science or equivalent practical experience.\n\nPreferred Skills\n- Experience with nginx, elasticsearch.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9007",
+    "category": "Product Manager",
+    "required_years": 3,
+    "required_skills": "agile, a/b testing, product management, data analysis, python, rest api, tableau",
+    "jd_text": "Job Title: Technical Product Manager\nCompany: CloudScale\nExperience Required: 3+ years\n\nAbout the Role\nWe are hiring a Technical Product Manager to design, build, and scale high-impact initiatives in our Product Manager team.\n\nRequired Qualifications\n- 3+ years of hands-on industry experience in Product Manager.\n- Strong proficiency in agile, a/b testing, product management, data analysis.\n- B.S. in Computer Science or equivalent practical experience.\n\nPreferred Skills\n- Experience with python, rest api, tableau.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  },
+  {
+    "jd_id": "JD_9008",
+    "category": "Cybersecurity Analyst",
+    "required_years": 4,
+    "required_skills": "linux, cybersecurity, oauth, siem, aws, sql, docker, ci/cd",
+    "jd_text": "Job Title: Application Security Engineer\nCompany: NovaTech\nExperience Required: 4+ years\n\nAbout the Role\nWe are hiring a Application Security Engineer to design, build, and scale high-impact initiatives in our Cybersecurity Analyst team.\n\nRequired Qualifications\n- 4+ years of hands-on industry experience in Cybersecurity Analyst.\n- Strong proficiency in linux, cybersecurity, oauth, siem.\n- B.S. in Cybersecurity or equivalent practical experience.\n\nPreferred Skills\n- Experience with aws, sql, docker, ci/cd.\n- Clear communication, ownership, and collaborative engineering mindset.\n"
+  }
+]

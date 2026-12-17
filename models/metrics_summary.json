@@ -1,0 +1,168 @@
+{
+  "dataset": {
+    "num_resumes": 440,
+    "num_categories": 8,
+    "categories": [
+      "Backend Engineer",
+      "Cybersecurity Analyst",
+      "Data Analyst",
+      "Data Scientist",
+      "DevOps & Cloud Engineer",
+      "Frontend Developer",
+      "Machine Learning Engineer",
+      "Product Manager"
+    ],
+    "num_pairs": 960,
+    "embedding_backend": "sbert:all-MiniLM-L6-v2"
+  },
+  "classifier_comparison": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  ],
+  "best_classifier": "Logistic Regression",
+  "confusion_matrix_labels": [
+    "Backend Engineer",
+    "Cybersecurity Analyst",
+    "Data Analyst",
+    "Data Scientist",
+    "DevOps & Cloud Engineer",
+    "Frontend Developer",
+    "Machine Learning Engineer",
+    "Product Manager"
+  ],
+  "confusion_matrix": [
+    [
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11
+    ]
+  ],
+  "tfidf_vs_sbert": {
+    "tfidf_same_role_mean": 0.1823,
+    "tfidf_cross_role_mean": 0.034,
+    "tfidf_separation_gap": 0.1483,
+    "sbert_same_role_mean": 0.5197,
+    "sbert_cross_role_mean": 0.3911,
+    "sbert_separation_gap": 0.1286
+  },
+  "scorer_comparison": [
+    {
+      "model": "XGBoost Regressor",
+      "rmse": 8.0906,
+      "mae": 5.6318,
+      "r2": 0.9308
+    },
+    {
+      "model": "Random Forest Regressor",
+      "rmse": 7.9786,
+      "mae": 5.4607,
+      "r2": 0.9327
+    }
+  ],
+  "best_scorer": "Random Forest Regressor",
+  "feature_importance": {
+    "skill_overlap_ratio": 0.4134,
+    "missing_skills_count": 0.4117,
+    "tfidf_similarity": 0.1346,
+    "matched_skills_count": 0.0143,
+    "experience_gap": 0.0089,
+    "embedding_similarity": 0.007,
+    "length_ratio": 0.004,
+    "jd_skills_count": 0.0037,
+    "education_match": 0.0024
+  }
+}

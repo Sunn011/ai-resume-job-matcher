@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1001 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(Daniel Verma) Tj T*
+(daniel.verma9006@example.com | https://github.com/danielverma | https://linkedin.com/in/dani) Tj T*
+(Summary) Tj T*
+(Cloud Infrastructure Engineer with 4+ years of experience building reliable solutions using ) Tj T*
+(Skills) Tj T*
+(kubernetes, terraform, microservices, aws, azure, elasticsearch, python, ci/cd, bash, docker) Tj T*
+(Experience) Tj T*
+(Cloud Infrastructure Engineer, DataPulse \(2024 - Present\)) Tj T*
+(- Provisioned multi-region AWS EKS Kubernetes clusters using Terraform modules and GitOps wo) Tj T*
+(- Built GitHub Actions CI/CD pipelines with automated security scanning, cutting deployment ) Tj T*
+(Engineer / Analyst, CoreGrid \(2022 - 2024\)) Tj T*
+(- Reduced cloud compute spend by 32% through autoscaling policies, spot instances, and conta) Tj T*
+(- Managed Linux production fleets and observability alerts achieving 4.9% SLA availability.) Tj T*
+(Education) Tj T*
+(B.S. in Information Systems, State University) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001294 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1364
+%%EOF

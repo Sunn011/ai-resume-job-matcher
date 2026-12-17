@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 974 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(Rohan Kim) Tj T*
+(rohan.kim9004@example.com | https://github.com/rohankim | https://linkedin.com/in/rohankim) Tj T*
+(Summary) Tj T*
+(React Engineer with 1+ years of experience building reliable solutions using typescript, css) Tj T*
+(Skills) Tj T*
+(typescript, css, ci/cd, agile, docker, pytest, vue.js, html, react, git, rest api, javascrip) Tj T*
+(Experience) Tj T*
+(React Engineer, Orbit AI \(2025 - Present\)) Tj T*
+(- Built modular React and TypeScript design system components used across 12 customer-facing) Tj T*
+(- Optimized bundle splitting, Core Web Vitals, and Lighthouse performance scores by 34%.) Tj T*
+(Engineer / Analyst, NovaTech \(2025 - 2025\)) Tj T*
+(- Integrated GraphQL and REST APIs with optimistic UI updates and comprehensive Playwright E) Tj T*
+(- Collaborated closely with designers in Agile sprints to ship accessible WCAG-compliant int) Tj T*
+(Education) Tj T*
+(B.S. in Computer Science, State University) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001266 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1336
+%%EOF

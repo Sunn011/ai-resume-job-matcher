@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 967 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+13 TL
+(Sofia Kim) Tj T*
+(sofia.kim9008@example.com | https://github.com/sofiakim | https://linkedin.com/in/sofiakim) Tj T*
+(Summary) Tj T*
+(Security Operations Engineer with 7+ years of experience building reliable solutions using a) Tj T*
+(Skills) Tj T*
+(aws, linux, siem, oauth, docker, python, bash, cybersecurity, sql, git) Tj T*
+(Experience) Tj T*
+(Security Operations Engineer, AstraLabs \(2023 - Present\)) Tj T*
+(- Triaged and investigated SIEM security alerts in Splunk, reducing mean time to respond by ) Tj T*
+(- Conducted OWASP vulnerability assessments and automated Python threat-hunting scripts acro) Tj T*
+(Engineer / Analyst, CoreGrid \(2019 - 2023\)) Tj T*
+(- Hardened OAuth2/JWT authentication flows and Linux container baselines across AWS environm) Tj T*
+(- Authored incident playbooks and conducted 8 tabletop drills for engineering and IT teams.) Tj T*
+(Education) Tj T*
+(B.S. in Cybersecurity, State University) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001259 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1329
+%%EOF
