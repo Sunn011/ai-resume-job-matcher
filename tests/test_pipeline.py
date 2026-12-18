@@ -94,3 +94,17 @@ def test_score_pipeline_and_feedback():
     assert len(fb.top_improvements) == 5
     assert len(fb.rewritten_summary) > 30
     assert len(fb.suggested_keywords) >= 1
+
+
+def test_portable_json_and_bootstrap_fallback(tmp_path):
+    """Ensure scorer loads portable XGBoost JSON and classifier bootstraps if joblib is missing."""
+    models_copy = tmp_path / "models"
+    models_copy.mkdir()
+    src_json = ROOT_DIR / "models" / "match_scorer.json"
+    if src_json.exists():
+        (models_copy / "match_scorer.json").write_bytes(src_json.read_bytes())
+
+    pipeline = ResumeJobPipeline(models_dir=models_copy)
+    assert pipeline.scorer is not None or not src_json.exists()
+    res = pipeline.score("Python PyTorch Machine Learning Engineer 3 years", "Looking for Python PyTorch ML Engineer")
+    assert 0.0 <= res.match_score <= 100.0

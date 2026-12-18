@@ -221,10 +221,10 @@ def train_pipeline(
         )
     }
 
-    # Save artifacts
+    # Save artifacts (XGBoost JSON is portable across Python and scikit-learn versions)
     joblib.dump(tfidf_vec, out_dir / "tfidf_vectorizer.joblib")
     joblib.dump(best_clf, out_dir / "job_classifier.joblib")
-    joblib.dump(best_reg, out_dir / "match_scorer.joblib")
+    xgb_model.save_model(str(out_dir / "match_scorer.json"))
 
     metrics_summary = {
         "dataset": {
@@ -269,18 +269,64 @@ class ResumeJobPipeline:
         self.matcher = SemanticMatcher()
         self._load_artifacts()
 
+    def _bootstrap_text_classifier(self) -> None:
+        """Fit TF-IDF + LogisticRegression from raw resumes CSV if pickled artifacts are incompatible."""
+        resumes_csv = self.models_dir.parent / "data" / "raw" / "resumes.csv"
+        if not resumes_csv.exists():
+            return
+        try:
+            df = pd.read_csv(resumes_csv)
+            texts = [
+                (parse_resume(t).lemmatized_text or parse_resume(t).clean_text)
+                for t in df["resume_text"].astype(str)
+            ]
+            vec = TfidfVectorizer(
+                stop_words="english",
+                ngram_range=(1, 2),
+                max_features=8000,
+                sublinear_tf=True,
+            )
+            X_vec = vec.fit_transform(texts)
+            clf = LogisticRegression(max_iter=1500, C=2.0, random_state=42)
+            clf.fit(X_vec, df["category"])
+            self.tfidf_vec = vec
+            self.classifier = clf
+        except Exception:
+            self.tfidf_vec = None
+            self.classifier = None
+
     def _load_artifacts(self) -> None:
         vec_path = self.models_dir / "tfidf_vectorizer.joblib"
         clf_path = self.models_dir / "job_classifier.joblib"
+        xgb_json_path = self.models_dir / "match_scorer.json"
         reg_path = self.models_dir / "match_scorer.joblib"
         metrics_path = self.models_dir / "metrics_summary.json"
 
-        if vec_path.exists():
-            self.tfidf_vec = joblib.load(vec_path)
-        if clf_path.exists():
-            self.classifier = joblib.load(clf_path)
-        if reg_path.exists():
-            self.scorer = joblib.load(reg_path)
+        try:
+            if vec_path.exists():
+                self.tfidf_vec = joblib.load(vec_path)
+            if clf_path.exists():
+                self.classifier = joblib.load(clf_path)
+        except Exception:
+            self.tfidf_vec = None
+            self.classifier = None
+
+        if self.tfidf_vec is None or self.classifier is None:
+            self._bootstrap_text_classifier()
+
+        if xgb_json_path.exists():
+            try:
+                xgb_reg = XGBRegressor()
+                xgb_reg.load_model(str(xgb_json_path))
+                self.scorer = xgb_reg
+            except Exception:
+                self.scorer = None
+        elif reg_path.exists():
+            try:
+                self.scorer = joblib.load(reg_path)
+            except Exception:
+                self.scorer = None
+
         if metrics_path.exists():
             self.metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
 
